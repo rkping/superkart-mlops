@@ -1,0 +1,50 @@
+{
+  "categories": {
+    "Product_Sugar_Content": [
+      "Low Sugar",
+      "No Sugar",
+      "Regular"
+    ],
+    "Product_Type": [
+      "Baking Goods",
+      "Breads",
+      "Breakfast",
+      "Canned",
+      "Dairy",
+      "Frozen Foods",
+      "Fruits and Vegetables",
+      "Hard Drinks",
+      "Health and Hygiene",
+      "Household",
+      "Meat",
+      "Others",
+      "Seafood",
+      "Snack Foods",
+      "Soft Drinks",
+      "Starchy Foods"
+    ],
+    "Store_Id": [
+      "OUT001",
+      "OUT002",
+      "OUT003",
+      "OUT004"
+    ]
+  },
+  "numeric": {
+    "Product_Weight": {
+      "min": 4.0,
+      "50%": 12.65,
+      "max": 20.65
+    },
+    "Product_Allocated_Area": {
+      "min": 0.004,
+      "50%": 0.056,
+      "max": 0.297
+    },
+    "Product_MRP": {
+      "min": 31.0,
+      "50%": 146.89,
+      "max": 254.34
+    }
+  }
+}

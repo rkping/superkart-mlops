@@ -1,0 +1,38 @@
+{
+  "scores": {
+    "global_mean": {
+      "RMSE": 1057.425732493951,
+      "MAE": 837.4934470583544,
+      "R2": -6.328795458809822e-07,
+      "bias_pred_minus_actual": 0.8412213128829528
+    },
+    "store_mean": {
+      "RMSE": 589.1021548260848,
+      "MAE": 464.9532714737022,
+      "R2": 0.6896285623205576,
+      "bias_pred_minus_actual": 0.28505991056786795
+    },
+    "gradient_boosting": {
+      "RMSE": 297.69884238272766,
+      "MAE": 136.26019235847272,
+      "R2": 0.9207398632932937,
+      "bias_pred_minus_actual": -1.3645771935913784
+    }
+  },
+  "parameters": {
+    "regressor__learning_rate": 0.08,
+    "regressor__max_depth": 3,
+    "regressor__n_estimators": 150
+  },
+  "best_cv_rmse": 320.8563302433248,
+  "seed": 42,
+  "folds": 4,
+  "sklearn": "1.8.0",
+  "train_rows": 7010,
+  "test_rows": 1753,
+  "source_revision": "local",
+  "split_sha256": {
+    "test.csv": "1fee78c2984e3325bd0d658ebd9610f91fc6205a8f97b3d072bf89da6c3f6a48",
+    "train.csv": "053bdd7e5ad72204fa763796e525fa7350add2900a487d219024f0ad316dd2d6"
+  }
+}
