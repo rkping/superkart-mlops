@@ -1,5 +1,5 @@
 {
-  "GitHub repository": null,
-  "Streamlit Community Cloud": null,
-  "Hugging Face Space": null
+  "GitHub repository": "https://github.com/rkping/superkart-mlops",
+  "Streamlit Community Cloud": "https://superkart-mlops-9hldszuecnthkskx5ohrsz.streamlit.app/",
+  "Hugging Face Space": "https://huggingface.co/spaces/rkping/superkart-mlops"
 }
